@@ -1,0 +1,5 @@
+node_modules/
+logs/
+.env
+data/embeddings-cache.json
+*.zip
