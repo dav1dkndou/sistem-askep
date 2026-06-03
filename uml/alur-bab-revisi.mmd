@@ -1,0 +1,38 @@
+flowchart TB
+  start((Start))
+
+  identifikasi["Pendahuluan<br/>Latar Belakang Masalah"]
+  literatur["Tinjauan Literatur"]
+  desain["Metodologi Penelitian"]
+  model["Desain dan Pengembangan<br/>Model Prototipe"]
+
+  analisis["Analisis dan Hasil"]
+  pengujian["Pemrosesan Data Pasien"]
+  implementasi["Implementasi Sistem<br/>Tampilan dan Fungsi"]
+  kesimpulan["Kesimpulan dan<br/>Rekomendasi"]
+  selesai((End))
+
+  bab1(("Bab 1"))
+  bab2(("Bab 2"))
+  bab3(("Bab 3"))
+  bab4(("Bab 4"))
+  bab5(("Bab 5"))
+
+  start --> identifikasi --> literatur --> desain --> model
+  model --> analisis --> pengujian --> implementasi --> kesimpulan --> selesai
+
+  identifikasi -.-> bab1
+  literatur -.-> bab2
+  desain -.-> bab3
+  model -.-> bab3
+  analisis -.-> bab4
+  kesimpulan -.-> bab5
+  bab5 -.-> selesai
+
+  classDef langkah fill:#d9e7f7,stroke:#5f89b8,stroke-width:1px,color:#0f2b46;
+  classDef bab fill:#cfe1f7,stroke:#5f89b8,stroke-width:1px,color:#0f2b46;
+  classDef titik fill:#c9daf2,stroke:#5f89b8,stroke-width:1px,color:#0f2b46;
+
+  class identifikasi,literatur,desain,model,analisis,pengujian,implementasi,kesimpulan langkah;
+  class bab1,bab2,bab3,bab4,bab5 bab;
+  class start,selesai titik;
